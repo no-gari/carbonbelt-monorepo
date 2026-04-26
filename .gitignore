@@ -1,0 +1,67 @@
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Excluded from monorepo
+showcase/
+DEPLOY.md
+README.md
+TESTING.md
+
+# Secrets / env
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+*.crt
+*credentials*
+*_accessKeys*
+.aws/
+.envrc
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# Next.js (frontend)
+.next/
+out/
+*.tsbuildinfo
+.vercel/
+
+# Vite / generic build (landing-page, plugin)
+dist/
+dist-ssr/
+
+# Python (backend)
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Django
+*.sqlite3
+*.sqlite3-journal
+db.sqlite3
+staticfiles/
+media/
+
+# Coverage / test
+.coverage
+htmlcov/
+coverage/

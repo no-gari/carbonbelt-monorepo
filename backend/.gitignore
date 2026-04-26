@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+*.sqlite3
+.env
+.venv/
+venv/
+staticfiles/
+media/
+.DS_Store
+
+# Secrets / credentials — never commit
+*.csv
+*credentials*
+*_accessKeys*
+.aws/
+.envrc
+*.pem
+*.key

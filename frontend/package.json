@@ -1,0 +1,33 @@
+{
+  "name": "carbonbelt-frontend",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "type-check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@worldcoin/minikit-js": "^1.9.9",
+    "jwt-decode": "^4.0.0",
+    "next": "15.5.7",
+    "react": "^19.0.0",
+    "react-cookie": "^7.1.4",
+    "react-dom": "^19.0.0",
+    "react-hot-toast": "^2.6.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.2",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "autoprefixer": "^10.4.22",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^3.4.14",
+    "typescript": "^5.4.5"
+  },
+  "engines": {
+    "node": ">= 20.0.0"
+  }
+}

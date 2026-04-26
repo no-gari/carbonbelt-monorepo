@@ -1,0 +1,35 @@
+{
+  "id": "carbonbelt",
+  "name": "Carbonbelt",
+  "description": "Measures the carbon footprint of every LLM call inside OpenClaw — Anthropic, Google, OpenAI, Ollama, and more. Earn points for using local models.",
+  "version": "0.1.2",
+  "enabledByDefault": true,
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "carbonbeltCode": {
+        "type": "string",
+        "title": "Activation code",
+        "description": "Get this from the Carbonbelt mini app inside World App.",
+        "format": "password"
+      },
+      "apiBaseUrl": {
+        "type": "string",
+        "title": "Carbonbelt API base URL",
+        "description": "HTTPS URL of the Carbonbelt backend. The plugin talks to /ws/agent/ under this host.",
+        "default": "https://54-250-204-16.sslip.io"
+      }
+    }
+  },
+  "uiHints": {
+    "carbonbeltCode": {
+      "label": "Activation code",
+      "placeholder": "CB-XXXX-XXXX",
+      "sensitive": true
+    },
+    "apiBaseUrl": {
+      "label": "Carbonbelt API"
+    }
+  }
+}
